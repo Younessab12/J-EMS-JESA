@@ -1,0 +1,3 @@
+celery -A j_ems worker -l info --pool=threads -c 5
+celery -A j_ems beat -l info
+./start-server ==> for redis

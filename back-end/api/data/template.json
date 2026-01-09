@@ -1,0 +1,1872 @@
+{
+    "calculations": {
+        "name": "process deliverable\r\n",
+        "data": [
+            {
+                "tabName": "Mech",
+                "content": [
+                    {
+                        "name": "Design",
+                        "type": "select",
+                        "value": "API 650",
+                        "options": [
+                            "API 661",
+                            "API 650",
+                            "ASME SECTION III DIV. 1",
+                            "Other"
+                        ],
+                        "position": "D7",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Corrosion Allowance (shell)",
+                        "type": "number",
+                        "value": 3,
+                        "disabled": false,
+                        "position": "D8",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Corrosion Allowance (Bottom)",
+                        "type": "number",
+                        "value": 3,
+                        "disabled": false,
+                        "position": "G8",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Agitator Support",
+                        "type": "string",
+                        "value": "Agitator Support",
+                        "disabled": false,
+                        "position": "A9",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Agitator Supplier",
+                        "type": "string",
+                        "value": "By Others",
+                        "disabled": false,
+                        "position": "G9",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Agitator Weight",
+                        "type": "number",
+                        "value": "-",
+                        "disabled": false,
+                        "position": "D10",
+                        "unit": "kg",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Walkway & Platform",
+                        "type": "string",
+                        "value": "(Note 5)",
+                        "disabled": false,
+                        "position": "D11",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffles Quantity",
+                        "type": "string",
+                        "value": "By Others",
+                        "disabled": false,
+                        "position": "D12",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffles Size",
+                        "type": "string",
+                        "value": "By Others",
+                        "disabled": false,
+                        "position": "G12",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "MATERIALS OF CONSTRUCTION (Shell)",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D14",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "MATERIALS OF CONSTRUCTION (Bottom)",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D15",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "MATERIALS OF CONSTRUCTION (Top)",
+                        "type": "string",
+                        "value": "-",
+                        "disabled": false,
+                        "position": "D16",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Type",
+                        "type": "select",
+                        "value": "Open",
+                        "options": [
+                            "Open",
+                            "Close",
+                            "Removable",
+                            "Semi-Elliptical",
+                            "Dished",
+                            "Other"
+                        ],
+                        "position": "G16",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Lining ",
+                        "type": "string",
+                        "value": "As per spec",
+                        "disabled": false,
+                        "position": "D17",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Manway Neck ",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D18",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Manway Neck Type",
+                        "type": "select",
+                        "value": "Davit",
+                        "options": [
+                            "Davit",
+                            "Hinge",
+                            "N/A"
+                        ],
+                        "position": "G18",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Manway Flange",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D19",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Manway Cover ",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D20",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Manway Reinforcement",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 or equivalent",
+                        "disabled": false,
+                        "position": "D21",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Davit",
+                        "type": "string",
+                        "value": "A 36 / S275 JR",
+                        "disabled": false,
+                        "position": "D22",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Max.Loading",
+                        "type": "number",
+                        "value": "*",
+                        "disabled": false,
+                        "position": "G22",
+                        "unit": "kg",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Supports (For Agitator)",
+                        "type": "string",
+                        "value": "A 36 w/ fluorine resistant painting",
+                        "disabled": false,
+                        "position": "D23",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Supports (For Agitator) Type",
+                        "type": "select",
+                        "value": "Separated Structure",
+                        "options": [
+                            "legs",
+                            "Separated Structure",
+                            "Skirt",
+                            "N/A"
+                        ],
+                        "position": "G23",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nozzle Neck ",
+                        "type": "string",
+                        "value": "A 106 Gr.B",
+                        "disabled": false,
+                        "position": "D24",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nozzel Flange ",
+                        "type": "string",
+                        "value": "A 105 rubberlined",
+                        "disabled": false,
+                        "position": "D25",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nozzel Blind Flange",
+                        "type": "string",
+                        "value": "A 105 rubberlined",
+                        "disabled": false,
+                        "position": "D26",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nozzel Reinforcement",
+                        "type": "string",
+                        "value": "A 516 Gr. 70",
+                        "disabled": false,
+                        "position": "D27",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Support Rings Insulation ",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D28",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Support Rings Vacuum",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D29",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Hold Down Lugs",
+                        "type": "string",
+                        "value": "A 516 Gr. 70",
+                        "disabled": false,
+                        "position": "D30",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Base Ring & Gussets",
+                        "type": "string",
+                        "value": "A 516 Gr. 70",
+                        "disabled": false,
+                        "position": "D31",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Main Girth Flange",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D32",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Internal Piping",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D33",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Fixed Internals",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D34",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Removable Internals",
+                        "type": "string",
+                        "value": "A 516 Gr. 70 rubber lined",
+                        "disabled": false,
+                        "position": "D35",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "External Stiffeners",
+                        "type": "string",
+                        "value": "A 516 Gr. 70",
+                        "disabled": false,
+                        "position": "D36",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Clips & Brackets External ",
+                        "type": "string",
+                        "value": "A 516 Gr. 70",
+                        "disabled": false,
+                        "position": "D37",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Clips & Brackets Internal ",
+                        "type": "string",
+                        "value": "Carbon Steel rubberlined       ",
+                        "disabled": false,
+                        "position": "D38",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Bolting External",
+                        "type": "string",
+                        "value": "A 193 Gr.B7",
+                        "disabled": false,
+                        "position": "D39",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Bolting Internal",
+                        "type": "string",
+                        "value": "A 193 Gr.B7",
+                        "disabled": false,
+                        "position": "D40",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nuts External",
+                        "type": "string",
+                        "value": "A 194 Gr.2H",
+                        "disabled": false,
+                        "position": "D41",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Nuts Internal",
+                        "type": "string",
+                        "value": "A 194 Gr.2H",
+                        "disabled": false,
+                        "position": "D42",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Gaskets",
+                        "type": "string",
+                        "value": "As per PMS, 0001-L.02a-00005",
+                        "disabled": false,
+                        "position": "D43",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Brick Lining Specification",
+                        "type": "string",
+                        "value": "JEC-Q3510-OSBL-IV/M.02a/00015",
+                        "disabled": false,
+                        "position": "D44",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Brick Lining Supplier",
+                        "type": "select",
+                        "value": "By Vendor",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G44",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Lining Specification",
+                        "type": "string",
+                        "value": "JEC-Q3510-OSBL-IV/M.02a/00014/17",
+                        "disabled": false,
+                        "position": "D45",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Lining Supplier",
+                        "type": "select",
+                        "value": "By Vendor",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G45",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Lining Thickness ",
+                        "type": "number",
+                        "value": 6,
+                        "disabled": false,
+                        "position": "D46",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "FireProofing Specification",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D47",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "FireProofing Supplier",
+                        "type": "select",
+                        "value": "N/A",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G47",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "FireProofing Thickness",
+                        "type": "number",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D48",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation Specification",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D49",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation Supplier",
+                        "type": "select",
+                        "value": "N/A",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G49",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation Specification",
+                        "type": "number",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "D50",
+                        "unit": "mm",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Surface Preparation Specification",
+                        "type": "string",
+                        "value": "JEC-Q3510-OSBL-IV/M.02a/00011",
+                        "disabled": false,
+                        "position": "D51",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Surface Preparation Supplier",
+                        "type": "select",
+                        "value": "By Vendor",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G51",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Painting Specification",
+                        "type": "string",
+                        "value": "JEC-Q3510-OSBL-IV/M.02a/00011",
+                        "disabled": false,
+                        "position": "D52",
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Painting Supplier",
+                        "type": "select",
+                        "value": "By Vendor",
+                        "options": [
+                            "By Vendor",
+                            "By Purchaser",
+                            "By Others",
+                            "N/A"
+                        ],
+                        "position": "G52",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Fabricated Weight",
+                        "type": "number",
+                        "value": 126241,
+                        "disabled": false,
+                        "position": "D55",
+                        "unit": "kg",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Operating Weight",
+                        "type": "number",
+                        "value": 2722178,
+                        "disabled": false,
+                        "position": "E55",
+                        "unit": "kg",
+                        "sheet_name": "Mech",
+                        "source": null
+                    },
+                    {
+                        "name": "Test Weight",
+                        "type": "number",
+                        "value": 2123115,
+                        "disabled": false,
+                        "position": "F55",
+                        "unit": "kg",
+                        "sheet_name": "Mech",
+                        "source": null
+                    }
+                ]
+            },
+            {
+                "tabName": "Process",
+                "content": [
+                    {
+                        "name": "Location",
+                        "type": "select",
+                        "value": "Outdoors",
+                        "options": [
+                            "Outdoors",
+                            "Indoors"
+                        ],
+                        "position": "D11",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Hazard Area Classification",
+                        "type": "select",
+                        "value": "No",
+                        "options": [
+                            "YES",
+                            "NO"
+                        ],
+                        "position": "D12",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "If YES, type:",
+                        "type": "string",
+                        "value": "N/A",
+                        "disabled": false,
+                        "position": "F12",
+                        "unit": null,
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Fluid",
+                        "type": "string",
+                        "value": "28% Phosphoric Acid",
+                        "disabled": false,
+                        "position": "D14",
+                        "unit": null,
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Operating Pressure",
+                        "type": "string",
+                        "value": "Atmospheric",
+                        "disabled": false,
+                        "position": "D15",
+                        "unit": "kg/cm2 (a)",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Design Pressure",
+                        "type": "string",
+                        "value": "Atmospheric + Full of Liquid ",
+                        "disabled": false,
+                        "position": "D16",
+                        "unit": "kg/cm2 (a)",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Operating Temperature",
+                        "type": "number",
+                        "value": 40,
+                        "disabled": false,
+                        "position": "D17",
+                        "unit": "°C",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Design Temperature",
+                        "type": "number",
+                        "value": "50 (Note 10)",
+                        "disabled": false,
+                        "position": "D18",
+                        "unit": "°C",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Density, Liquid",
+                        "type": "number",
+                        "value": 1300,
+                        "disabled": false,
+                        "position": "D19",
+                        "unit": "Kg/m3",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Throughput (filling/emptying)",
+                        "type": "string",
+                        "value": "677 (max) / 225",
+                        "disabled": false,
+                        "position": "D20",
+                        "unit": "m3/h",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Inside Diameter",
+                        "type": "number",
+                        "value": 15,
+                        "disabled": false,
+                        "position": "D23",
+                        "unit": "m",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Height",
+                        "type": "number",
+                        "value": 11.3,
+                        "disabled": false,
+                        "position": "D24",
+                        "unit": "m",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Capacity",
+                        "type": "number",
+                        "value": 1996.8748304380124,
+                        "disabled": true,
+                        "position": "D25",
+                        "unit": "m3",
+                        "sheet_name": "Process",
+                        "source": null
+                    },
+                    {
+                        "name": "Free Board",
+                        "type": "number",
+                        "value": 650,
+                        "disabled": false,
+                        "position": "D26",
+                        "unit": "mm",
+                        "sheet_name": "Process",
+                        "source": null
+                    }
+                ]
+            }
+        ]
+    }
+}
+
+
+
+
+
+
+{
+    "calculations": {
+        "name": "mecha",
+        "data": [
+            {
+                "tabName": "INPUT",
+                "content": [
+                    {
+                        "name": "Design Code",
+                        "type": "string",
+                        "value": "API 650 13th Edition 2020",
+                        "disabled": false,
+                        "position": "F12",
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Type of Roof",
+                        "type": "select",
+                        "value": "OPEN TOP",
+                        "options": [
+                            "OPEN TOP",
+                            "CONE",
+                            "DOME"
+                        ],
+                        "position": "F14",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Support type ",
+                        "type": "string",
+                        "value": "Supported",
+                        "disabled": false,
+                        "position": "F15",
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Is roof designed frangible roof ?",
+                        "type": "select",
+                        "value": "NO",
+                        "options": [
+                            "YES",
+                            "NO"
+                        ],
+                        "position": "F16",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Site Use Group as per API 650 Annex E definition",
+                        "type": "select",
+                        "value": "SUG-III",
+                        "options": [
+                            "SEG-I",
+                            "SEG-II",
+                            "SEG-III"
+                        ],
+                        "position": "F20",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Zone classification as per API 650 Annex E definition",
+                        "type": "select",
+                        "value": 0,
+                        "options": [
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4"
+                        ],
+                        "position": "F21",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Site Class as per API 650 Annex E definition",
+                        "type": "select",
+                        "value": "C",
+                        "options": [
+                            "A",
+                            "B",
+                            "C",
+                            "D",
+                            "E",
+                            "F"
+                        ],
+                        "position": "F22",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Design wind speed (3-SEC GUST)",
+                        "type": "number",
+                        "value": 33,
+                        "disabled": false,
+                        "position": "F23",
+                        "unit": "m/s",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Internal Design Pressure ",
+                        "type": "number",
+                        "value": 200,
+                        "disabled": false,
+                        "position": "F27",
+                        "unit": "mm WC",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "External Design Pressure",
+                        "type": "number",
+                        "value": 50,
+                        "disabled": false,
+                        "position": "F29",
+                        "unit": "mm WC",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Design Temperature ",
+                        "type": "number",
+                        "value": 50,
+                        "disabled": false,
+                        "position": "F31",
+                        "unit": "°C",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Product Stored",
+                        "type": "input",
+                        "value": null,
+                        "disabled": false,
+                        "position": "F32",
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Specific Gravity of Stored Product ",
+                        "type": "number",
+                        "value": 1.84,
+                        "disabled": false,
+                        "position": "F33",
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Tank Inside Diameter ",
+                        "type": "number",
+                        "value": 15,
+                        "disabled": true,
+                        "position": "F34",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": 11.0
+                    },
+                    {
+                        "name": "Tank Height ",
+                        "type": "number",
+                        "value": 11.3,
+                        "disabled": true,
+                        "position": "F35",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": 12.0
+                    },
+                    {
+                        "name": "Internal Pressure Head ",
+                        "type": "number",
+                        "value": 0.10876641526176858,
+                        "disabled": false,
+                        "position": "F36",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "High High Liquid Level",
+                        "type": "number",
+                        "value": 8.865,
+                        "disabled": false,
+                        "position": "F37",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Level considered for design ",
+                        "type": "select",
+                        "value": "HHLL",
+                        "options": [
+                            "HHLL",
+                            "User-defined",
+                            "Tank straigth height"
+                        ],
+                        "position": "F38",
+                        "disabled": false,
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "User-defined design level for calculation",
+                        "type": "number",
+                        "value": null,
+                        "disabled": false,
+                        "position": "F39",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Design Liquid Level for calculation ",
+                        "type": "number",
+                        "value": 8.97376641526177,
+                        "disabled": true,
+                        "position": "F40",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Nominal Capacity ",
+                        "type": "number",
+                        "value": 1979.966778776392,
+                        "disabled": true,
+                        "position": "F41",
+                        "unit": "m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Max.Working Capacity ",
+                        "type": "number",
+                        "value": 1566.5748116666352,
+                        "disabled": true,
+                        "position": "F42",
+                        "unit": "m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Steel material density",
+                        "type": "number",
+                        "value": 7850,
+                        "disabled": false,
+                        "position": "F44",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Density factor of water. MPa per meter ",
+                        "type": "number",
+                        "value": 0.00981,
+                        "disabled": false,
+                        "position": "F45",
+                        "unit": "Mpa/m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Gravitational field strength",
+                        "type": "number",
+                        "value": 9.8099,
+                        "disabled": false,
+                        "position": "F46",
+                        "unit": "N/kg",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Corrosion Allowance of Roof ",
+                        "type": "number",
+                        "value": 3,
+                        "disabled": false,
+                        "position": "F48",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Corrosion Allowance of Bottom ",
+                        "type": "number",
+                        "value": 3,
+                        "disabled": false,
+                        "position": "F49",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation thickness for roof",
+                        "type": "number",
+                        "value": 0,
+                        "disabled": false,
+                        "position": "F55",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation density for roof",
+                        "type": "number",
+                        "value": 192,
+                        "disabled": false,
+                        "position": "F56",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation thickness for shell",
+                        "type": "number",
+                        "value": 0,
+                        "disabled": false,
+                        "position": "F57",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Insulation density for shell",
+                        "type": "number",
+                        "value": 192,
+                        "disabled": false,
+                        "position": "F58",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Rubber lining thickness for roof ",
+                        "type": "number",
+                        "value": 0,
+                        "disabled": false,
+                        "position": "F64",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Rubber lining thickness for shell",
+                        "type": "number",
+                        "value": 6,
+                        "disabled": false,
+                        "position": "F65",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Rubber lining thickness for bottom ",
+                        "type": "number",
+                        "value": 6,
+                        "disabled": false,
+                        "position": "F66",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Rubber lining Density",
+                        "type": "number",
+                        "value": 1500,
+                        "disabled": false,
+                        "position": "F67",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Mortar thickness",
+                        "type": "number",
+                        "value": 3,
+                        "disabled": false,
+                        "position": "F71",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Mortar density",
+                        "type": "number",
+                        "value": 1400,
+                        "disabled": false,
+                        "position": "F72",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Bricks extended upto",
+                        "type": "number",
+                        "value": 1000,
+                        "disabled": false,
+                        "position": "F76",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Brick lining thickness for shell ",
+                        "type": "number",
+                        "value": 18,
+                        "disabled": false,
+                        "position": "F77",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Brick lining thickness for bottom",
+                        "type": "number",
+                        "value": 63,
+                        "disabled": false,
+                        "position": "F78",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Brick density",
+                        "type": "number",
+                        "value": 1500,
+                        "disabled": false,
+                        "position": "F79",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffe quantity",
+                        "type": "number",
+                        "value": 4,
+                        "disabled": false,
+                        "position": "F83",
+                        "unit": null,
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffles height",
+                        "type": "number",
+                        "value": 3.5,
+                        "disabled": false,
+                        "position": "F84",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffles width",
+                        "type": "number",
+                        "value": 0.05,
+                        "disabled": false,
+                        "position": "F85",
+                        "unit": "m",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Baffles thickness",
+                        "type": "number",
+                        "value": 5,
+                        "disabled": false,
+                        "position": "F86",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Lead Sheet thickness",
+                        "type": "number",
+                        "value": 6,
+                        "disabled": false,
+                        "position": "F90",
+                        "unit": "mm",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    },
+                    {
+                        "name": "Lead Sheet density",
+                        "type": "number",
+                        "value": 11340,
+                        "disabled": false,
+                        "position": "F91",
+                        "unit": "kg/m^3",
+                        "sheet_name": "INPUT",
+                        "source": null
+                    }
+                ]
+            },
+            {
+                "tabName": "Shell Calculation",
+                "content": [
+                    {
+                        "name": "shell calculation ",
+                        "type": "table",
+                        "value": {
+                            "columns": [
+                                "N° Shell course",
+                                "Width of shell course (mm)",
+                                "Material ",
+                                "Corrosion Allowance (mm)",
+                                "Sd (MPa)",
+                                "St (MPa)",
+                                "Hyd test shell thk tt (mm)",
+                                "Thk as per 1-foot Method td (mm)",
+                                "Required thk (mm)",
+                                "Provided thk t(mm)",
+                                "Corroded thk (mm)",
+                                "Result"
+                            ],
+                            "rows": [
+                                [
+                                    "1st course*",
+                                    2000,
+                                    "A516 Gr 70",
+                                    3,
+                                    173.33333333333331,
+                                    195,
+                                    3.269342725752513,
+                                    9.767539442307704,
+                                    9.767539442307704,
+                                    10,
+                                    7,
+                                    "OK PROCEED"
+                                ],
+                                [
+                                    "2th course",
+                                    2000,
+                                    "A516 Gr 70",
+                                    3,
+                                    173.33333333333331,
+                                    195,
+                                    2.5154965719063593,
+                                    8.207077903846166,
+                                    8.207077903846166,
+                                    8,
+                                    5,
+                                    "ERROR"
+                                ],
+                                [
+                                    "3th course",
+                                    2000,
+                                    "A516 Gr 70",
+                                    3,
+                                    173.33333333333331,
+                                    195,
+                                    1.7616504180602055,
+                                    6.6466163653846255,
+                                    6.6466163653846255,
+                                    8,
+                                    5,
+                                    "OK PROCEED"
+                                ],
+                                [
+                                    "4th course",
+                                    2000,
+                                    "A516 Gr 70",
+                                    3,
+                                    173.33333333333331,
+                                    195,
+                                    1.0078042642140517,
+                                    5.086154826923087,
+                                    5.086154826923087,
+                                    6,
+                                    3,
+                                    "OK PROCEED"
+                                ],
+                                [
+                                    "5th course",
+                                    1500,
+                                    "A516 Gr 70",
+                                    3,
+                                    173.33333333333331,
+                                    195,
+                                    0.25395811036789767,
+                                    3.5256932884615484,
+                                    3.5256932884615484,
+                                    5,
+                                    2,
+                                    "ERROR"
+                                ],
+                                [
+                                    "6th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "7th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "8th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "9th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "10th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "11th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "12th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "13th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "14th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    "15th course",
+                                    null,
+                                    null,
+                                    null,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    null,
+                                    null,
+                                    0
+                                ],
+                                [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    -1,
+                                    null,
+                                    null,
+                                    null
+                                ],
+                                [
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    null,
+                                    -1,
+                                    null,
+                                    null,
+                                    null
+                                ]
+                            ]
+                        },
+                        "disabled": true,
+                        "position": "B33:M50",
+                        "sheet_name": "Shell Calculation",
+                        "source": null
+                    }
+                ]
+            },
+            {
+                "tabName": "Wind Analysis",
+                "content": [
+                    {
+                        "name": "Outside diameter",
+                        "type": "number",
+                        "value": 15.02,
+                        "disabled": true,
+                        "position": "J9",
+                        "unit": "m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Required bottom plate under the shell thickness",
+                        "type": "number",
+                        "value": 7,
+                        "disabled": true,
+                        "position": "J10",
+                        "unit": "mm",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Yield stress of bottom plate under the shell",
+                        "type": "number",
+                        "value": 260,
+                        "disabled": true,
+                        "position": "J11",
+                        "unit": "Mpa",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Effective area of shell, Ae = DxHT",
+                        "type": "number",
+                        "value": 169.726,
+                        "disabled": true,
+                        "position": "J12",
+                        "unit": "m^2",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Extra Loads considered (%) in Wind = 0 %",
+                        "type": "number",
+                        "value": 0,
+                        "disabled": false,
+                        "position": "J13",
+                        "unit": "%",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Design wind pressure on vertical shell (API 650)",
+                        "type": "number",
+                        "value": 0.3479490747922438,
+                        "disabled": true,
+                        "position": "J14",
+                        "unit": "Kpa",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Design wind pressure on vertical shell (NV 65)",
+                        "type": "number",
+                        "value": 0.7256937193756753,
+                        "disabled": true,
+                        "position": "J15",
+                        "unit": "Kpa",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Design wind pressure on roof",
+                        "type": "number",
+                        "value": 0.578611944598338,
+                        "disabled": true,
+                        "position": "J16",
+                        "unit": "Kpa",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Horizontal wind load on shell, ",
+                        "type": "number",
+                        "value": 123169.09221475586,
+                        "disabled": true,
+                        "position": "J17",
+                        "unit": "N",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Vertical wind load on roof,",
+                        "type": "number",
+                        "value": 0,
+                        "disabled": true,
+                        "position": "J18",
+                        "unit": "N",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Pressure factor",
+                        "type": "number",
+                        "value": 0.4,
+                        "disabled": false,
+                        "position": "J20",
+                        "unit": null,
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Overturning moment about the shell-to-bottom joint from horizontal plus vertical wind pressure, ",
+                        "type": "number",
+                        "value": 695905.3710133707,
+                        "disabled": true,
+                        "position": "J21",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Overturning moment about the shell-to-bottom joint from horizontal wind pressure, ",
+                        "type": "number",
+                        "value": 695905.3710133707,
+                        "disabled": true,
+                        "position": "J23",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Moment about the shell-to-bottom joint from the nominal weight of the roof plate + attached structural",
+                        "type": "number",
+                        "value": 34482.43584802686,
+                        "disabled": true,
+                        "position": "J25",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Moment about the shell-to-bottom joint from design internal pressure,",
+                        "type": "number",
+                        "value": 2609807.0359734516,
+                        "disabled": true,
+                        "position": "J27",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Moment about the shell-to-bottom joint from the nominal weight of the shell + attachements",
+                        "type": "number",
+                        "value": 2540396.7719318024,
+                        "disabled": true,
+                        "position": "J29",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Weight of a band of liquid, ",
+                        "type": "number",
+                        "value": 9476.297334516428,
+                        "disabled": true,
+                        "position": "J31",
+                        "unit": "N/m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Liquid hold down weight, ",
+                        "type": "number",
+                        "value": 447155.40466202726,
+                        "disabled": true,
+                        "position": "J33",
+                        "unit": "N",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Moment about the shell-to-bottom joint from liquid weight ",
+                        "type": "number",
+                        "value": 3358137.0890118247,
+                        "disabled": true,
+                        "position": "J35",
+                        "unit": "N.m",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Annular plate length checking",
+                        "type": "input",
+                        "value": "Annular plate is not well designed, please check",
+                        "disabled": true,
+                        "position": "D43",
+                        "unit": null,
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Frictional force",
+                        "type": "number",
+                        "value": 204174.12981724742,
+                        "disabled": true,
+                        "position": "J47",
+                        "unit": "N",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Horizontal wind load on shell, ",
+                        "type": "number",
+                        "value": 123169.09221475586,
+                        "disabled": true,
+                        "position": "J48",
+                        "unit": "N",
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Checking of sliding force as per 5.11.4",
+                        "type": "input",
+                        "value": "Tank is not subject to sliding forces",
+                        "disabled": true,
+                        "position": "D50",
+                        "unit": null,
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    },
+                    {
+                        "name": "Anchorage requirement ",
+                        "type": "input",
+                        "value": "Anchorage is required for wind",
+                        "disabled": true,
+                        "position": "C63",
+                        "unit": null,
+                        "sheet_name": "Wind Analysis",
+                        "source": null
+                    }
+                ]
+            }
+        ]
+    }
+}
