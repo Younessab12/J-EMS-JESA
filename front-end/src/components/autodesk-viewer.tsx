@@ -122,7 +122,6 @@ export default function ForgeViewer({ urn, accessToken }: ForgeViewerProps) {
                       const viewer = viewerRef.current
                       viewer.navigation.setRequestHomeView(true)
                       viewer.fitToView()
-                      viewer.setLightPreset(7)
                       viewer.setBackgroundColor(255, 255, 255, 255, 255, 255)
                       console.log("✅ Model loaded successfully.")
                     },

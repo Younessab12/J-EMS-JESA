@@ -205,7 +205,7 @@ export default function ThreeDAPS() {
                   <Download className="h-4 w-4" />
                   {isDownloading ? "Downloading..." : "Download"}
                 </Button>
-                <Button
+                {/* <Button
                   onClick={handleSubmit}
                   disabled={isSubmitting || isSubmitted}
                   className="gap-2 shadow-sm transition-all hover:shadow-md"
@@ -221,7 +221,7 @@ export default function ThreeDAPS() {
                       {isSubmitting ? "Submitting..." : "Submit Design"}
                     </>
                   )}
-                </Button>
+                </Button> */}
               </>
             )}
           </div>

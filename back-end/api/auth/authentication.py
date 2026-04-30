@@ -21,6 +21,6 @@ class AzureADJWTAuthentication(BaseAuthentication):
         
 
         elapsed_time = time.time() - start_time
-        print(f"Token validation and user creation took {elapsed_time:.4f} seconds")
         user = AzureADUser(payload)
+        print(f"Authenticated user: {user}")
         return (user, None)

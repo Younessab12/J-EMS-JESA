@@ -7,7 +7,8 @@ class UserProfileView(generics.RetrieveAPIView):
     serializer_class = UsersSerializer
 
     def get_object(self):
-        return self.request.user.user 
+        print(self.request.user.user)
+        return self.request.user.user  # Access the user_cache object
 
 
 class UsersListView(generics.ListAPIView):

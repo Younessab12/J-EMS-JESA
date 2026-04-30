@@ -7,7 +7,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Label } from "@/components/ui/label"
-import { LockIcon } from "lucide-react"
+import { LockIcon, Plus, Trash2 } from "lucide-react"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { Button } from "@/components/ui/button"
 import { ChevronDown } from "lucide-react"
@@ -86,6 +86,33 @@ export default function DynamicTabs({ data, onChange, defaultTab }: DynamicTabsP
     onChange(tabName, itemName, newValue)
   }
 
+  const handleAddRow = (tabName: string, item: ContentItem) => {
+    if (item.disabled) return
+    
+    const newRow = item.value.columns.map((col: string, index: number) => {
+      if (index === 0) {
+        // First column - generate a default label
+        return `Row ${item.value.rows.length + 1}`
+      }
+      // Other columns - empty value with unit if applicable
+      const sampleCell = item.value.rows[0]?.[index]
+      if (typeof sampleCell === "object" && sampleCell?.unit) {
+        return { value: "", unit: sampleCell.unit }
+      }
+      return ""
+    })
+    
+    const newRows = [...item.value.rows, newRow]
+    handleValueChange(tabName, item.name, { ...item.value, rows: newRows }, item.code)
+  }
+
+  const handleDeleteRow = (tabName: string, item: ContentItem, rowIndex: number) => {
+    if (item.disabled || item.value.rows.length <= 1) return
+    
+    const newRows = item.value.rows.filter((_: any, index: number) => index !== rowIndex)
+    handleValueChange(tabName, item.name, { ...item.value, rows: newRows }, item.code)
+  }
+
   const renderContent = (item: ContentItem, tabName: string) => {
     switch (item.type) {
       case "input":
@@ -145,10 +172,23 @@ export default function DynamicTabs({ data, onChange, defaultTab }: DynamicTabsP
 
         return (
           <div className="w-full">
-            <Label className="mb-2 flex items-center gap-1.5">
-              {item.name}
-              {item.disabled && <LockIcon className="h-3.5 w-3.5 text-muted-foreground" />}
-            </Label>
+            <div className="mb-2 flex items-center justify-between">
+              <Label className="flex items-center gap-1.5">
+                {item.name}
+                {item.disabled && <LockIcon className="h-3.5 w-3.5 text-muted-foreground" />}
+              </Label>
+              {!item.disabled && (
+                <Button
+                  onClick={() => handleAddRow(tabName, item)}
+                  size="sm"
+                  variant="outline"
+                  className="gap-1.5"
+                >
+                  <Plus className="h-4 w-4" />
+                  Add Row
+                </Button>
+              )}
+            </div>
             <div className={item.disabled ? "relative" : ""}>
               {item.disabled && (
                 <div className="absolute -top-2 -right-2 z-10 rounded-full bg-muted-foreground/10 p-1.5">
@@ -158,38 +198,64 @@ export default function DynamicTabs({ data, onChange, defaultTab }: DynamicTabsP
               <Table className={item.disabled ? "opacity-90" : ""}>
                 <TableHeader>
                   <TableRow className={item.disabled ? "bg-muted/50" : ""}>
-                    {item.value.columns.map((column: string, index: number) => (
-                      <TableHead key={index}>{column}</TableHead>
+                    {item.value.columns.map((column: string, colIndex: number) => (
+                      <TableHead key={colIndex}>{column}</TableHead>
                     ))}
+                    {!item.disabled && <TableHead className="w-[60px]">Actions</TableHead>}
                   </TableRow>
                 </TableHeader>
                 <TableBody>
-                  {item.value.rows.map((row: any, rowIndex: number) => (
+                  {item.value.rows.map((row: any[], rowIndex: number) => (
                     <TableRow key={rowIndex} className={item.disabled ? "bg-muted/30" : ""}>
-                      <TableCell>
-                        <div className="flex items-center">
-                          <Input
-                            value={row.value || row}
-                            disabled={item.disabled}
-                            onChange={(e) => handleValueChange(tabName, item.name, e.target.value, item.code)}
-                            className={`min-w-[100px] ${
-                              item.disabled ? "bg-muted/70 text-muted-foreground border-muted cursor-not-allowed" : ""
-                            }`}
-                          />
-                        </div>
-                      </TableCell>
-                      <TableCell>
-                        <div className="flex items-center">
-                          <Input
-                            value={row.unit || ""}
-                            disabled={item.disabled}
-                            onChange={(e) => handleValueChange(tabName, item.name, e.target.value, item.code)}
-                            className={`min-w-[100px] ${
-                              item.disabled ? "bg-muted/70 text-muted-foreground border-muted cursor-not-allowed" : ""
-                            }`}
-                          />
-                        </div>
-                      </TableCell>
+                      {row.map((cell: any, cellIndex: number) => {
+                        const isFirstColumn = cellIndex === 0
+                        const cellValue = typeof cell === "object" ? cell?.value : cell
+                        const cellUnit = typeof cell === "object" ? cell?.unit : null
+
+                        return (
+                          <TableCell key={cellIndex}>
+                            <div className="flex items-center gap-2">
+                              <Input
+                                value={cellValue || ""}
+                                disabled={item.disabled || isFirstColumn}
+                                onChange={(e) => {
+                                  const newRows = [...item.value.rows]
+                                  if (typeof cell === "object") {
+                                    newRows[rowIndex][cellIndex] = {
+                                      ...cell,
+                                      value: e.target.value,
+                                    }
+                                  } else {
+                                    newRows[rowIndex][cellIndex] = e.target.value
+                                  }
+                                  handleValueChange(tabName, item.name, { ...item.value, rows: newRows }, item.code)
+                                }}
+                                className={`min-w-[100px] ${
+                                  item.disabled || isFirstColumn
+                                    ? "bg-muted/70 text-muted-foreground border-muted cursor-not-allowed"
+                                    : ""
+                                }`}
+                              />
+                              {cellUnit && (
+                                <span className="text-sm text-muted-foreground whitespace-nowrap">{cellUnit}</span>
+                              )}
+                            </div>
+                          </TableCell>
+                        )
+                      })}
+                      {!item.disabled && (
+                        <TableCell>
+                          <Button
+                            onClick={() => handleDeleteRow(tabName, item, rowIndex)}
+                            size="sm"
+                            variant="ghost"
+                            className="h-8 w-8 p-0 hover:bg-destructive/10 hover:text-destructive"
+                            disabled={item.value.rows.length <= 1}
+                          >
+                            <Trash2 className="h-4 w-4" />
+                          </Button>
+                        </TableCell>
+                      )}
                     </TableRow>
                   ))}
                 </TableBody>
@@ -337,4 +403,4 @@ export default function DynamicTabs({ data, onChange, defaultTab }: DynamicTabsP
   )
 }
 
-export type { TabData }
+export type { TabData, ContentItem }

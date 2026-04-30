@@ -1,0 +1,662 @@
+[
+    {
+        "tabName": "Tank Parameters",
+        "content": [
+            {
+                "name": "Tank Diameter",
+                "type": "number",
+                "value": 14000,
+                "code": "D",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Shell Thickness",
+                "type": "number",
+                "value": 12,
+                "code": "THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Number of Plates",
+                "type": "number",
+                "value": 4,
+                "code": "nbPlates",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Number of Courses",
+                "type": "number",
+                "value": 3,
+                "code": "nbCourses",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Tank Height",
+                "type": "number",
+                "value": 2500,
+                "code": "Height",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Standard Length of Plates",
+                "type": "number",
+                "value": 6000,
+                "code": "L_standard",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Offset between Plates",
+                "type": "number",
+                "value": 5000,
+                "code": "Offset",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName": "Annular Plates Parameters",
+        "content": [
+            {
+                "name": "Annular Plate Thickness",
+                "type": "number",
+                "value": 10,
+                "code": "An_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Projection",
+                "type": "number",
+                "value": 80,
+                "code": "projection",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Edge Length",
+                "type": "number",
+                "value": 1100,
+                "code": "Edge_Length",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Angle of Plates",
+                "type": "number",
+                "value": 45,
+                "code": "Angle_of_Plates",
+                "unit": "degrees",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "LWL",
+                "type": "number",
+                "value": 14,
+                "code": "LWL",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName":"Central Plate Parameters",
+        "content":[
+            {
+                "name": "Central Plate Width",
+                "type": "number",
+                "value": 6000,
+                "code": "Central_Width",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Central Plate Height",
+                "type": "number",
+                "value": 2000,
+                "code": "Central_Height",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Central Plate Thickness",
+                "type": "number",
+                "value": 14,
+                "code": "Central_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Overlap",
+                "type": "number",
+                "value": 50,
+                "code": "Overlap",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Central Offset",
+                "type": "number",
+                "value": 600,
+                "code": "Offset_Central",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName":"Clean Out Door Parameters",
+        "content":[
+            {
+                "name": "Wear Plate Thickness",
+                "type": "number",
+                "value": 14,
+                "code": "Wear_Plate_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Projection",
+                "type": "number",
+                "value": 200,
+                "code": "Projection_Cleanout",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Neck Thickness",
+                "type": "number",
+                "value": 20,
+                "code": "Neck_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Flange Thickness",
+                "type": "number",
+                "value": 25,
+                "code": "Flange_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Gasket Thickness",
+                "type": "number",
+                "value": 6,
+                "code": "Gasket_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Pad Clearance",
+                "type": "number",
+                "value": 15,
+                "code": "Pad_Clearance",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Cover Thickness",
+                "type": "number",
+                "value": 30,
+                "code": "Cover_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Nut Height",
+                "type": "number",
+                "value": 40,
+                "code": "Nut_Height",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Bolt Length",
+                "type": "number",
+                "value": 120,
+                "code": "Bolt_length",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Cleanout Shell index",
+                "type": "number",
+                "value": 1,
+                "code": "cleanoutShellIndex",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Height of Opening H",
+                "type": "number",
+                "value": 1219,
+                "code": "Height_of_Opening_h",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Width of Opening b",
+                "type": "number",
+                "value": 1219,
+                "code": "Width_of_Opening_b",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Arc width w",
+                "type": "number",
+                "value": 3200,
+                "code": "Arc_width_W",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Upper Corner Radius r2",
+                "type": "number",
+                "value": 1310,
+                "code": "Upper_Corner_Radius_r2",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Edge Distance e",
+                "type": "number",
+                "value": 38,
+                "code": "Edge_Distance_e",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Flange Width f3",
+                "type": "number",
+                "value": 114,
+                "code": "Flange_Width_f3",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Bottom Flange Width f2",
+                "type": "number",
+                "value": 127,
+                "code": "Bottom_Flange_Width_f2",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Special Bolt Spacing g",
+                "type": "number",
+                "value": 114,
+                "code": "Special_Bolt_Spacing_g",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Number of Bolts",
+                "type": "number",
+                "value": 52,
+                "code": "Number_of_Bolts_Cleanout",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Diameter of Bolts",
+                "type": "number",
+                "value": 24,
+                "code": "Diameter_of_Bolts",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Plate Length",
+                "type": "number",
+                "value": 600,
+                "code": "Cleanout_Plate_length",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName":"Nozzle Parameters",
+        "content":[
+            {
+                "name": "Nozzle Orientation",
+                "type": "number",
+                "value": 65,
+                "code": "OrientationNozzle",
+                "unit": "degrees",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Flange Orientation",
+                "type": "number",
+                "value": 0,
+                "code": "OrientationFlange",
+                "unit": "degrees",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Nozzle Location",
+                "type": "number",
+                "value": -750,
+                "code": "LocationNozzle",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Nozzle Projection",
+                "type": "number",
+                "value": 178,
+                "code": "Projection_Nozzle",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Pipe Thickness",
+                "type": "number",
+                "value": 14,
+                "code": "Pipe_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Nozzle LWL",
+                "type": "number",
+                "value": 45,
+                "code": "LWL_Nozzle",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Groove Width",
+                "type": "number",
+                "value": 2,
+                "code": "GrooveWidth",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Pad Thickness",
+                "type": "number",
+                "value": 5,
+                "code": "Pad_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Offset Flange",
+                "type": "number",
+                "value": 4,
+                "code": "OffsetFlange",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Nozzle Gasket Thickness",
+                "type": "number",
+                "value": 4.5,
+                "code": "GasketTHK_Nozzle",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Pipe OD",
+                "type": "number",
+                "value": 508,
+                "code": "Pipe_OD",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "DR",
+                "type": "number",
+                "value": 511,
+                "code": "DR",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Dimension_L",
+                "type": "number",
+                "value": 1055,
+                "code": "Dimension_L",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Dimension_W",
+                "type": "number",
+                "value": 1285,
+                "code": "Dimension_W",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Min Flange Thickness",
+                "type": "number",
+                "value": 43,
+                "code": "MinFlangeTHK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Flange OD",
+                "type": "number",
+                "value": 700,
+                "code": "FlangeOD",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Raised Face D",
+                "type": "number",
+                "value": 585,
+                "code": "RaisedFaceD",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Bolt Circle Diameter",
+                "type": "number",
+                "value": 635,
+                "code": "BoltCircleDiameter",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Number Of Holes",
+                "type": "number",
+                "value": 20,
+                "code": "NbHoles_Nozzle",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Hole Diameter",
+                "type": "number",
+                "value": 30,
+                "code": "HoleDiameter",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName":"Compression RIng",
+        "content":[
+            {
+                "name": "Compression H",
+                "type": "number",
+                "value": 120,
+                "code": "Compression_H",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Compression Thickness",
+                "type": "number",
+                "value": 20,
+                "code": "Compression_THK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Compression Flip",
+                "type": "select",
+                "value": "Down",
+                "code": "CompressionFlip",
+                "options": [
+                    "Up",
+                    "Down"
+                ],
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    },
+    {
+        "tabName":"Roof Parameters",
+        "content":[
+            {
+                "name": "Roof Width",
+                "type": "number",
+                "value": 6000,
+                "code": "RoofWidth",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Roof Height",
+                "type": "number",
+                "value": 2000,
+                "code": "RoofHeight",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Roof Thickness",
+                "type": "number",
+                "value": 8,
+                "code": "RoofTHK",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Roof Overlap",
+                "type": "number",
+                "value": 0,
+                "code": "RoofOverlap",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Roof Offset",
+                "type": "number",
+                "value": 500,
+                "code": "RoofOffset",
+                "unit": "mm",
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Slope A",
+                "type": "number",
+                "value": 1,
+                "code": "SlopeA",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "Slope B",
+                "type": "number",
+                "value": 4,
+                "code": "SlopeB",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            },
+            {
+                "name": "StartID",
+                "type": "number",
+                "value": 200,
+                "code": "StartID",
+                "unit": null,
+                "disabled": false,
+                "visible_if": null
+            }
+        ]
+    }
+]

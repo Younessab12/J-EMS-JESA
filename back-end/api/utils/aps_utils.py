@@ -15,19 +15,91 @@ env_path = Path(__file__).resolve().parents[2] / ".env"
 load_dotenv(dotenv_path=env_path, override=True)
 
 
+# # --- Utility function ---
+# def parse_parameters(params):
+#     parsed_parameters = {}
+#     for tab in params:
+#         tab_name = tab.get("tabName")  # (kept for future use)
+#         content = tab.get("content", [])
+#         for param in content:
+#             value = param.get("value")
+#             code = param.get("code")
+#             if code:  # ✅ avoid None keys
+#                 parsed_parameters[code] = value
+#     return parsed_parameters
+
+
 # --- Utility function ---
 def parse_parameters(params):
+    """
+    Parse parameters from the dynamic tabs structure.
+    Handles regular fields and table types.
+    
+    For tables:
+    - Extracts column names (codes) from the "columns" array
+    - Creates lists for each column based on row data
+    - Example: A table with columns ["Course", "PlateHeights", "PlatesTHKs"]
+              creates: {"PlateHeights": [3000, 2500, 1500], "PlatesTHKs": [12, 12, 10]}
+    """
     parsed_parameters = {}
+    
     for tab in params:
         tab_name = tab.get("tabName")  # (kept for future use)
         content = tab.get("content", [])
+        
         for param in content:
-            value = param.get("value")
+            param_type = param.get("type")
             code = param.get("code")
-            if code:  # ✅ avoid None keys
+            value = param.get("value")
+            
+            if not code:  # ✅ skip if no code
+                continue
+            
+            if param_type == "table":
+                # Handle table type
+                if isinstance(value, dict):
+                    columns = value.get("columns", [])
+                    rows = value.get("rows", [])
+                    
+                    # Initialize lists for each column (skip first column if it's just labels)
+                    for col_idx, col_name in enumerate(columns):
+                        # Skip label columns (like "Course", "Metric", etc.)
+                        # Only process columns that look like data codes
+                        if col_idx == 0:  # Skip first column (usually labels)
+                            continue
+                        
+                        # Extract values from each row for this column
+                        col_values = []
+                        for row in rows:
+                            if isinstance(row, list) and len(row) > col_idx:
+                                cell = row[col_idx]
+                                if isinstance(cell, dict):
+                                    cell_value = cell.get("value")
+                                    # Try to convert to number if possible
+                                    try:
+                                        cell_value = float(cell_value) if '.' in str(cell_value) else int(cell_value)
+                                    except (ValueError, TypeError):
+                                        pass  # Keep as string
+                                    col_values.append(cell_value)
+                        
+                        # Store the column data with the column name as key
+                        parsed_parameters[col_name] = col_values
+            else:
+                # Handle regular fields (number, string, select, input)
+                # Try to convert to appropriate type
+                if param_type == "number":
+                    try:
+                        value = float(value) if '.' in str(value) else int(value)
+                    except (ValueError, TypeError):
+                        pass  # Keep original value
+                elif param_type == "select":
+                    # Convert string booleans to actual booleans
+                    if value in ["true", "false"]:
+                        value = value == "true"
+                
                 parsed_parameters[code] = value
+    print("Parsed Parameters:", parsed_parameters)
     return parsed_parameters
-
 
 # --- Main APS Design Generator Class ---
 class APSDesignGenerator:
@@ -125,14 +197,14 @@ class APSDesignGenerator:
                     "verb": "put",
                     "headers": {"Authorization": f"Bearer {self.access_token}"},
                 },
-                # "OutputZipAzure": {
-                #     "url": generate_upload_url(f"designs/{file_name}"),
-                #     "verb": "put",
-                #     "headers": {
-                #         "x-ms-blob-type": "BlockBlob",
-                #         "Content-Type": "application/zip"
-                #     }
-                # },
+                "OutputZipAzure": {
+                    "url": generate_upload_url(f"designs/{file_name}"),
+                    "verb": "put",
+                    "headers": {
+                        "x-ms-blob-type": "BlockBlob",
+                        "Content-Type": "application/zip"
+                    }
+                },
                 
             },
         }

@@ -18,7 +18,6 @@ def get_jwks_task():
         response.raise_for_status()
         jwks = response.json()
         r.set('azure_jwks', json.dumps(jwks), ex=24*60*60)  # cache 24 hours
-        print(f"JWKS fetched and cached in {time.time() - start_time} seconds")
         return jwks
     except Exception as e:
         logger.error(f"Failed to fetch JWKS: {e}")

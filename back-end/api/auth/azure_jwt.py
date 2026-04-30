@@ -22,7 +22,6 @@ def get_jwks():
             r.set("azure_jwks", json.dumps(jwks), ex=60*60*24)
         except Exception as e:
             logger.warning(f"Failed to cache JWKS in Redis: {e}")
-        print(f"JWKS fetched from Azure in {time.time() - start_time} seconds")
         return jwks
     except Exception as e:
         logger.error(f"Failed to fetch JWKS from Azure: {e}")
@@ -34,7 +33,6 @@ def get_jwks_from_cache():
         start_time = time.time()
         cached_jwks = r.get("azure_jwks")
         if cached_jwks:
-            print(f"JWKS fetched from cache in {time.time() - start_time} seconds")
             return json.loads(cached_jwks)
         else:
             logger.info("JWKS not found in cache, fetching from Azure")

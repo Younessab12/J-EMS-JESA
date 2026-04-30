@@ -8,6 +8,7 @@ class AzureADUser:
         self.is_authenticated = True
         self.username = token_data.get("name")
         self.oid = token_data.get("oid")
+        print(f"Creating AzureADUser: username={self.username}, oid={self.oid}")
 
         # Attach user_cache object based on oid
         try:
